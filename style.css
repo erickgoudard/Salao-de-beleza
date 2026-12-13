@@ -1,3 +1,4 @@
+
 :root {
     --bg-champagne: #fdfdfd;
     --bg-champagne-grad: #f4ebe4;
@@ -193,20 +194,35 @@ button, input, select {
 }
 
 .btn-secundario {
-    background-color: #ffffff;
-    color: var(--grafite-escuro);
-    border: 1px solid var(--borda-bota);
+    background-color: var(--dourado-escuro);
+    color: #ffffff;
+    border: 1px solid var(--dourado-escuro);
     padding: 16px 32px;
     border-radius: 9999px;
     font-weight: 600;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: background-color 0.2s ease;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
 .btn-secundario:hover {
-    background-color: var(--bg-champagne);
+    background-color: var(--grafite-escuro);
+    border-color: var(--grafite-escuro);
+}
+
+/* Botão Ver Catálogo no Início: rosa forte -> rosa claro ao passar o rato/clicar */
+.hero-acoes .btn-secundario {
+    background-color: var(--dourado-escuro);
+    color: #ffffff;
+    border: 1px solid var(--dourado-escuro);
+}
+
+.hero-acoes .btn-secundario:hover,
+.hero-acoes .btn-secundario:active {
+    background-color: var(--champagne-nude);
+    color: var(--grafite-escuro);
+    border-color: var(--borda-bota);
 }
 
 .btn-full {
@@ -343,11 +359,12 @@ button, input, select {
 .sobre-conteudo .titulo-secao {
     margin-bottom: 24px;
 }
+
 .texto-paragrafo {
     color: var(--texto-suave);
-    font-size: 19px;      /* Aumenta o tamanho do texto (ajuste para 18px ou 20px se preferir) */
-    line-height: 1.7;     /* Aumentado levemente para acompanhar a letra maior */
-    margin-bottom: 24px;  /* Espaço um pouco maior entre os parágrafos */
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 24px;
 }
 
 .sobre-metricas {
@@ -383,12 +400,9 @@ button, input, select {
     background-color: #ffffff;
     color: var(--grafite-escuro);
     border: 1px solid var(--borda-bota);
-    
-    /* Valores aumentados para deixar o botão maior */
-    padding: 16px 56px;       /* Antes: 12px 40px (aumenta altura e largura) */
-    min-height: 56px;         /* Antes: 48px */
-    font-size: 18px;          /* Antes: 16px */
-    
+    padding: 16px 56px;
+    min-height: 56px;
+    font-size: 18px;
     border-radius: 9999px;
     font-weight: 600;
     cursor: pointer;
@@ -467,6 +481,19 @@ button, input, select {
 
 .servico-rodape {
     padding: 0 24px 24px;
+}
+
+.servico-card .btn-primario {
+    background-color: var(--dourado-escuro);
+    color: #ffffff;
+    border: 1px solid var(--dourado-escuro);
+}
+
+.servico-card .btn-primario:hover,
+.servico-card .btn-primario:active {
+    background-color: var(--champagne-nude);
+    color: var(--grafite-escuro);
+    border-color: var(--borda-bota);
 }
 
 /* 4. Avaliações */
@@ -587,7 +614,7 @@ button, input, select {
 
 .btn-whatsapp {
     width: 100%;
-    background-color: #492000; /* Marrom claro */
+    background-color: #492000;
     color: #ffffff;
     font-weight: 700;
     font-size: 18px;
@@ -604,12 +631,11 @@ button, input, select {
 }
 
 .btn-whatsapp:hover {
-    background-color: #613005; /* Leve escurecida ao passar o mouse */
+    background-color: #613005;
 }
 
-/* Estado quando clicado novamente: fundo marrom escuro */
 .btn-whatsapp.marrom-escuro {
-    background-color: #3b2820; /* Marrom escuro */
+    background-color: #3b2820;
 }
 
 .btn-whatsapp.marrom-escuro:hover {
